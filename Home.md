@@ -1,4 +1,5 @@
-Welcome to the sorry-i-meant-bees wiki!
+[Welcome to the sorry-i-meant-bees wiki!](https://github.com/barionleg/sorry-i-meant-bees/wiki)
+
 
 
 
